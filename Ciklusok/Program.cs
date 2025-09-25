@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics.Eventing.Reader;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -50,7 +51,7 @@ namespace Ciklusok
             }
 
             Console.WriteLine("|-------------------------------------------------->");
-            */
+            
 
             List<int> paros = new List<int>();
             List<int> paratlan = new List<int>();
@@ -76,7 +77,34 @@ namespace Ciklusok
             }
             Console.WriteLine($"{parosSzamlalo} db páros szám, és itt a lista: {string.Join(", ", paros)}");
             Console.WriteLine($"{paratlanSzamlalo} db páratlan szám, és itt a lista: {string.Join(", ", paratlan)}");
+            */
 
+            Console.WriteLine("|-------------------------------------------------->");
+
+
+            string szavak = "";
+            int darab = 0;
+            bool befejez = false;
+            while (befejez != true)
+                {
+                Console.WriteLine("Adj meg egy szót: ");
+                szavak = Console.ReadLine();
+                if (szavak.Length > 5)
+                    {
+                        darab = darab + 1;
+                    }
+                else if (szavak == "vége")
+                {
+                    Console.WriteLine(darab);
+                    befejez = true;
+                    break;
+                
+                }
+                
+
+                
+            }
+            
         }
 
     }
